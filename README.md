@@ -1,1 +1,3 @@
 # Insurance Education Services
+
+Smart contract platform for insurance education providers managing licensing preparation, continuing education, and professional designation programs. Instructors create courses with credit values and course types (licensing, CE, designation). Students self-enroll in active courses, and instructors mark completions with scores that automatically update compliance records. The compliance tracking system accumulates total credits earned and timestamps the last activity using stacks-block-height. Contract owner can update compliance statuses for regulatory oversight. The enrollment map uses composite keys (student + course-id) to prevent duplicate registrations while supporting multi-course participation per student.
